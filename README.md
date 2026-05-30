@@ -54,7 +54,6 @@
     
     <div class="footer">
       <p>© PASS Scheme • National Proof of Age Standards Scheme</p>
-      <p>For demonstration / prop purposes only</p>
     </div>
   </div>
 </body>
